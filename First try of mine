@@ -1,0 +1,20 @@
+# My first attempt only involves the hand of the user. It doesn't count the influence of the special cards, but still count them as cards in the total numbers of cards.
+# The code use nested sequences : one for the number of cards we can pull without loosing, and one containing the first, calculating the probability by cardinals numbers calcul.
+
+
+import math 
+
+C_t = 94 # Total number of cards
+u = C_t # Total number of cards we can pull without loosing at range n
+n = 1 # Range
+p = 1 # Probability of winning, at range n
+v = int(input("Card pulled")) # Card pulled (! Enter "1" for special cards, 1-valued card and 0-valued card !)
+
+while v !=5709:
+    u += -(v-1)-1
+    p *= 1-((C_t-n)-u)/(C_t-n)
+    print("If you pull another card, you could win at", p*100, "%")
+
+    n+=1
+    v = int(input("Card pulled, or 5709 to stop : "))
+print("End")
