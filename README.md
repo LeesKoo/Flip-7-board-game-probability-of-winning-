@@ -1,77 +1,77 @@
-# Flip 7 – Règles du jeu
+# Flip 7 – Game Rules
 
-## Objectif
+## Objective
 
-Piocher des cartes pour accumuler un maximum de points **sans tomber sur un doublon**.
-Le premier à dépasser **200 points** en fin de manche gagne la partie.
+Draw cards to accumulate as many points as possible **without landing on a duplicate**.
+The first player to reach **200 points** at the end of a round wins the game.
 
-## Matériel
+## Components
 
-- **94 cartes** :
-  - **79 Numéros** (0 à 12) : un seul 0, un seul 1, deux 2, trois 3… douze 12.
-  - **6 Bonus** : +2, +4, +6, +8, +10, ×2
-  - **9 Spéciales** : 3× Stop, 3× Trois à la suite, 3× Seconde Chance
+- **94 cards**:
+  - **79 Number cards** (0–12): one 0, one 1, two 2s, three 3s… twelve 12s.
+  - **6 Bonus cards**: +2, +4, +6, +8, +10, ×2
+  - **9 Special cards**: 3× Stop, 3× Three in a Row, 3× Second Chance
 
-## Déroulement d'une manche
+## Round Structure
 
-### 1. Distribution initiale
+### 1. Initial Deal
 
-Le Donneur distribue une carte face visible à chaque joueur (lui-même inclus).
-Si une Spéciale apparaît, on la résout immédiatement.
+The Dealer deals one face-up card to each player (including themselves).
+If a Special card appears, it is resolved immediately.
 
-### 2. Tour de table
+### 2. Turn Order
 
-Le Donneur interroge chaque joueur actif, en commençant par son voisin de gauche.
-Chaque joueur choisit :
+The Dealer asks each active player, starting with the player to their left.
+Each player chooses:
 
-| Choix | Effet |
-|-------|-------|
-| **Encore** | Reçoit la carte du dessus, face visible |
-| **Stop** | Quitte la manche et **garde ses points** |
+| Choice | Effect |
+|--------|--------|
+| **Again** | Receives the top card, face up |
+| **Stop** | Leaves the round and **keeps their points** |
 
-### 3. Le risque
+### 3. The Risk
 
-Si la carte reçue est un **Numéro déjà devant vous** → vous « sautez » :
-- Manche terminée
-- **0 point** (bonus compris)
-- Cartes retournées face cachée
+If the card drawn is a **Number you already have in front of you** → you "bust":
+- Round over for you
+- **0 points** (bonuses included)
+- Cards turned face down
 
-### 4. Fin de manche
+### 4. End of Round
 
-La manche s'arrête quand :
-- Plus aucun joueur n'est actif, **ou**
-- Un joueur aligne **7 Numéros différents** (le 0 compte, Bonus/Spéciales non) → **Flip 7**
+The round ends when:
+- No players are active, **or**
+- A player lines up **7 different Number cards** (0 counts, Bonus/Specials don't) → **Flip 7**
 
-## Cartes Spéciales
+## Special Cards
 
-| Carte | Effet |
-|-------|-------|
-| **Stop** | Vous désignez un joueur actif (vous y compris) ; il quitte la manche mais **garde ses points** |
-| **Trois à la suite** | Le joueur ciblé **doit** piocher 3 cartes une par une. S'il saute ou fait un Flip 7, il s'arrête immédiatement |
-| **Seconde Chance** | Se garde devant soi. Si on pioche un doublon, on défausse la Seconde Chance **et** le doublon → on reste en jeu. Une seule à la fois ; une seconde se transmet à un autre joueur actif |
+| Card | Effect |
+|------|--------|
+| **Stop** | You designate an active player (including yourself); they leave the round but **keep their points** |
+| **Three in a Row** | The targeted player **must** draw 3 cards, one at a time. If they bust or hit a Flip 7, they stop immediately |
+| **Second Chance** | Kept in front of you. If you draw a duplicate, you discard the Second Chance **and** the duplicate → you stay in the game. Only one at a time; a second one is passed to another active player. Discarded at end of round if unused. |
 
-## Calcul du score (ordre strict)
+## Scoring (strict order)
 
-1. Additionner les cartes **Numéro**
-2. Si **×2** présent → doubler ce total
-3. Ajouter les **Bonus fixes** (+2, +4, +6, +8, +10)
-4. Ajouter **+15** si **Flip 7** réalisé
+1. Add up your **Number** cards
+2. If **×2** is present → double that total
+3. Add **fixed Bonuses** (+2, +4, +6, +8, +10)
+4. Add **+15** if you achieved a **Flip 7**
 
-> ⚠️ Le ×2 ne double **ni** les Bonus fixes **ni** les 15 points du Flip 7.
-> Un ×2 sans aucun Numéro ne vaut 0.
+> ⚠️ ×2 does **not** double fixed Bonuses **or** the 15 Flip 7 points.
+> A ×2 with no Number cards is worth 0.
 
-### Exemple
+### Example
 
-Arrêt avec `3, 5, 7, 10, 11, ×2, +4` :
+Stopped with `3, 5, 7, 10, 11, ×2, +4`:
 
 ```
 (3 + 5 + 7 + 10 + 11) = 36
-36 × 2                   = 72
-72 + 4                   = 76 points
+36 × 2                 = 72
+72 + 4                 = 76 points
 ```
 
-## Fin de partie
+## End of Game
 
-- Le seuil de 200 se vérifie **en fin de manche**, tous les scores comptés.
-- Le joueur au **plus haut total** l'emporte.
-- **Égalité en tête** : manches supplémentaires jusqu'à désigner un unique gagnant.   
+- The 200-point threshold is checked **at the end of a round**, once all scores are tallied.
+- The player with the **highest total** wins.
+- **Tie at the top**: extra rounds are played until a single winner is determined.   
